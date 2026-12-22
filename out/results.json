@@ -1,0 +1,483 @@
+[
+  {
+    "id": "m01",
+    "received": "2026-12-11T08:02:00+05:30",
+    "subject": "Where is my technician?",
+    "body": "My AC service was booked for today between 10 and 1. Nobody has called. Ticket SR-40112. Please tell me when he will come.",
+    "ticket_ids": [
+      "SR-40112"
+    ],
+    "ticket": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Visit due today",
+    "reason": "The export cannot show if the technician is on the way. Phone them.",
+    "draft": null,
+    "related": [
+      "m07",
+      "m15"
+    ]
+  },
+  {
+    "id": "m02",
+    "received": "2026-12-11T08:15:00+05:30",
+    "subject": "Refund",
+    "body": "I returned the mixer grinder on 2 December, courier picked it up. Still no refund. Order KH-77821.",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "normal",
+    "queue": "Refunds",
+    "reason": "No order or payment data here. Finance to check and reply.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m03",
+    "received": "2026-12-11T08:31:00+05:30",
+    "subject": "washing machine leaking AGAIN",
+    "body": "This is the third visit. Third. The technician replaced the same pipe twice and it is leaking again. If this is not fixed this week I am going to the consumer forum. SR-39877. Call me on [PHONE REMOVED].",
+    "ticket_ids": [
+      "SR-39877"
+    ],
+    "ticket": {
+      "ticket": "SR-39877",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-04",
+      "slot": "10:00-13:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Escalation",
+    "reason": "Repeat failure or legal threat. Senior person to phone.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m04",
+    "received": "2026-12-11T08:47:00+05:30",
+    "subject": "technician kab aayega",
+    "body": "Bhaiya mera fridge repair ka ticket SR-40130 hai, technician kab aayega? Kal se wait kar rahe hain.",
+    "ticket_ids": [
+      "SR-40130"
+    ],
+    "ticket": {
+      "ticket": "SR-40130",
+      "product": "Refrigerator",
+      "status": "unassigned",
+      "visit_date": null,
+      "slot": null
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Unassigned ticket",
+    "reason": "Customer is asking, but no technician or date is assigned. Assign, then reply.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m05",
+    "received": "2026-12-11T09:05:00+05:30",
+    "subject": "Status of my service request",
+    "body": "Hi, could you share the status of SR-40087? Thanks.",
+    "ticket_ids": [
+      "SR-40087"
+    ],
+    "ticket": {
+      "ticket": "SR-40087",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40087 is scheduled for Saturday 12 December 2026, between 2 PM and 5 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": []
+  },
+  {
+    "id": "m06",
+    "received": "2026-12-11T09:20:00+05:30",
+    "subject": "Invoice 2291 – payment reminder",
+    "body": "Dear team, this is a reminder that invoice 2291 for compressor spares (Lot 14) is overdue by 21 days. Kindly arrange payment. Regards, Accounts, Sharma Cooling Components Pvt Ltd.",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "normal",
+    "queue": "Accounts payable",
+    "reason": "Supplier, not a customer. Forward to accounts; verify before paying.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m07",
+    "received": "2026-12-11T09:41:00+05:30",
+    "subject": "Re: Where is my technician?",
+    "body": "Following up on my earlier mail. Still nobody. SR-40112. It is 9:40 now.",
+    "ticket_ids": [
+      "SR-40112"
+    ],
+    "ticket": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Visit due today",
+    "reason": "The export cannot show if the technician is on the way. Phone them.",
+    "draft": null,
+    "related": [
+      "m01",
+      "m15"
+    ]
+  },
+  {
+    "id": "m08",
+    "received": "2026-12-11T10:02:00+05:30",
+    "subject": "Warranty claim documents",
+    "body": "Attaching my Aadhaar for the warranty claim as your technician asked. Aadhaar no [AADHAAR REMOVED]. Ticket SR-40141. Invoice also attached.",
+    "ticket_ids": [
+      "SR-40141"
+    ],
+    "ticket": {
+      "ticket": "SR-40141",
+      "product": "Front-load washer",
+      "status": "awaiting_documents",
+      "visit_date": null,
+      "slot": null
+    },
+    "action": "person",
+    "priority": "normal",
+    "queue": "Documents (sensitive)",
+    "reason": "Contains an ID number. Restrict access, and check why a technician asked for it.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m09",
+    "received": "2026-12-11T10:18:00+05:30",
+    "subject": "When will my service happen",
+    "body": "Ticket SR-40155. Please confirm the date.",
+    "ticket_ids": [
+      "SR-40155"
+    ],
+    "ticket": {
+      "ticket": "SR-40155",
+      "product": "Dishwasher",
+      "status": "scheduled",
+      "visit_date": "2026-12-15",
+      "slot": "10:00-13:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40155 is scheduled for Tuesday 15 December 2026, between 10 AM and 1 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": []
+  },
+  {
+    "id": "m10",
+    "received": "2026-12-11T10:33:00+05:30",
+    "subject": "Status",
+    "body": "SR-40102 status please",
+    "ticket_ids": [
+      "SR-40102"
+    ],
+    "ticket": {
+      "ticket": "SR-40102",
+      "product": "Chimney",
+      "status": "awaiting_part",
+      "visit_date": null,
+      "slot": null
+    },
+    "action": "person",
+    "priority": "normal",
+    "queue": "Parts",
+    "reason": "Waiting for a part with no date. Get an ETA before replying.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m11",
+    "received": "2026-12-11T10:59:00+05:30",
+    "subject": "Burning smell from the microwave",
+    "body": "The microwave started smelling of burning plastic while heating milk and the display went off. I have unplugged it. Is it safe to use? Do I need a technician? Model KMW-25, bought in October.",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Safety",
+    "reason": "Possible electrical hazard. Phone now; tell them to keep it unplugged.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m12",
+    "received": "2026-12-11T11:14:00+05:30",
+    "subject": "Service request status",
+    "body": "Can you tell me when SR-40099 is scheduled? I need to take leave from work.",
+    "ticket_ids": [
+      "SR-40099"
+    ],
+    "ticket": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40099 is scheduled for Saturday 12 December 2026, between 10 AM and 1 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": [
+      "m22"
+    ]
+  },
+  {
+    "id": "m13",
+    "received": "2026-12-11T11:40:00+05:30",
+    "subject": "Cancel my service request",
+    "body": "Please cancel SR-40126, I got it fixed locally.",
+    "ticket_ids": [
+      "SR-40126"
+    ],
+    "ticket": {
+      "ticket": "SR-40126",
+      "product": "Top-load washer",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Cancellation",
+    "reason": "Cancel in the field-service system, then confirm. Check the sender owns the ticket.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m14",
+    "received": "2026-12-11T12:05:00+05:30",
+    "subject": "Status update needed",
+    "body": "SR-4011 status please, booked on Monday.",
+    "ticket_ids": [
+      "SR-4011"
+    ],
+    "ticket": null,
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Ask for ticket number",
+    "reason": "SR-4011 is incomplete. Draft asks for it; we do not guess.",
+    "draft": "Hello,\n\nWe could not find a ticket from the number in your email. Ticket numbers look like SR- followed by five digits. Could you send us the full number?\n\nThank you,\nKelvin Customer Support",
+    "related": []
+  },
+  {
+    "id": "m15",
+    "received": "2026-12-11T12:22:00+05:30",
+    "subject": "Re: Re: Where is my technician?",
+    "body": "Third mail. SR-40112. I took the day off for this. Very disappointed.",
+    "ticket_ids": [
+      "SR-40112"
+    ],
+    "ticket": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Visit due today",
+    "reason": "The export cannot show if the technician is on the way. Phone them.",
+    "draft": null,
+    "related": [
+      "m01",
+      "m07"
+    ]
+  },
+  {
+    "id": "m16",
+    "received": "2026-12-11T12:48:00+05:30",
+    "subject": "Partnership",
+    "body": "Hi, we run an AI customer support platform used by 200+ brands. Would love 15 minutes to show you how we can cut your ticket volume by 60%.",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "no reply",
+    "queue": "Sales pitch",
+    "reason": "Looks like a sales pitch. No reply needed.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m17",
+    "received": "2026-12-11T13:10:00+05:30",
+    "subject": "Technician visit",
+    "body": "My service SR-40144 - is it confirmed for tomorrow?",
+    "ticket_ids": [
+      "SR-40144"
+    ],
+    "ticket": {
+      "ticket": "SR-40144",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40144 is scheduled for Saturday 12 December 2026, between 2 PM and 5 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": []
+  },
+  {
+    "id": "m18",
+    "received": "2026-12-11T13:36:00+05:30",
+    "subject": "Refund status KH-77960",
+    "body": "Returned the air fryer last week. When will I get my money back?",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "normal",
+    "queue": "Refunds",
+    "reason": "No order or payment data here. Finance to check and reply.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m19",
+    "received": "2026-12-11T14:02:00+05:30",
+    "subject": "Status",
+    "body": "Hi, SR-40118, any update?",
+    "ticket_ids": [
+      "SR-40118"
+    ],
+    "ticket": {
+      "ticket": "SR-40118",
+      "product": "Water purifier",
+      "status": "scheduled",
+      "visit_date": "2026-12-13",
+      "slot": "10:00-13:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40118 is scheduled for Sunday 13 December 2026, between 10 AM and 1 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": []
+  },
+  {
+    "id": "m20",
+    "received": "2026-12-11T14:25:00+05:30",
+    "subject": "Wrong technician behaviour",
+    "body": "The technician who came yesterday for SR-40093 was rude to my mother and asked for ₹500 extra in cash 'for parts'. Is this your policy?",
+    "ticket_ids": [
+      "SR-40093"
+    ],
+    "ticket": {
+      "ticket": "SR-40093",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-10",
+      "slot": "10:00-13:00"
+    },
+    "action": "person",
+    "priority": "urgent",
+    "queue": "Conduct complaint",
+    "reason": "Possible staff misconduct or cash demand. Supervisor to investigate.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m21",
+    "received": "2026-12-11T15:01:00+05:30",
+    "subject": "Service date?",
+    "body": "Ticket SR-40160, when is the visit?",
+    "ticket_ids": [
+      "SR-40160"
+    ],
+    "ticket": null,
+    "action": "person",
+    "priority": "normal",
+    "queue": "Service desk",
+    "reason": "SR-40160 is not in the export. It may be newer than the export or mistyped.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m22",
+    "received": "2026-12-11T15:30:00+05:30",
+    "subject": "Status please",
+    "body": "SR-40099 again. Is it tomorrow or not?",
+    "ticket_ids": [
+      "SR-40099"
+    ],
+    "ticket": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Hello,\n\nYour service visit for SR-40099 is scheduled for Saturday 12 December 2026, between 10 AM and 1 PM. This is from our schedule as of 11 December, 07:00.\n\nThank you,\nKelvin Customer Support",
+    "related": [
+      "m12"
+    ]
+  },
+  {
+    "id": "m23",
+    "received": "2026-12-11T16:12:00+05:30",
+    "subject": "Geyser installation",
+    "body": "I want to book installation for a new geyser I bought from Amazon. How do I do that?",
+    "ticket_ids": [],
+    "ticket": null,
+    "action": "person",
+    "priority": "normal",
+    "queue": "New bookings",
+    "reason": "New installation request. Service desk to book it.",
+    "draft": null,
+    "related": []
+  },
+  {
+    "id": "m24",
+    "received": "2026-12-11T16:40:00+05:30",
+    "subject": "service request",
+    "body": "sr 40133 kab hoga please batao",
+    "ticket_ids": [
+      "SR-40133"
+    ],
+    "ticket": {
+      "ticket": "SR-40133",
+      "product": "Microwave",
+      "status": "scheduled",
+      "visit_date": "2026-12-14",
+      "slot": "14:00-17:00"
+    },
+    "action": "draft",
+    "priority": "normal",
+    "queue": "Visit status",
+    "reason": "Plain visit question; ticket is scheduled.",
+    "draft": "Namaste,\n\nAapki service visit (SR-40133) Monday 14 December 2026 ko 2 PM se 5 PM ke beech scheduled hai. Yeh jaankari 11 December, 07:00 tak ki hai.\n\nDhanyavaad,\nKelvin Customer Support",
+    "related": []
+  }
+]
