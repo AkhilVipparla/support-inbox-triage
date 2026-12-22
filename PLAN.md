@@ -1,6 +1,8 @@
 # How this was planned
 
-Built with Claude Code (in place of Codex). A separate Claude agent, given only the data file and the brief, proposed the first plan. It was then challenged before any code was written.
+## Planning workflow with Codex
+
+Given a separate Codex agent only the data file and the brief. Asked it to propose an initial plan, then challenge its assumptions before writing code.
 
 ## Its plan, in short
 
@@ -12,7 +14,7 @@ It was a good plan. The masking, the "nothing is sent" rule, never guessing tick
 
 | Proposed | Changed to | Why |
 |---|---|---|
-| Keyword holds, then draft anything that is a status question | Draft only if **every sentence** is recognised | A keyword list fails open: danger worded a new way, next to a status question, would be drafted |
+| Keyword holds, then draft anything that is a status question | Draft only if every sentence is recognised | A keyword list fails open: danger worded a new way, next to a status question, would be drafted |
 | Draft m01 (visit due that day), superseded later | Never draft for a same-day visit | A 07:00 export cannot say whether the technician is coming |
 | Process in order, using only earlier mail | A second pass over the whole batch | A later cancel or complaint must withdraw an earlier draft |
 | Markdown review file | HTML page with approve, edit, comment, download | The team has to be able to correct it |
